@@ -140,6 +140,12 @@ The driver talks to the API with the Ruby standard library only. See
 
 The [Go SDK](https://github.com/noderings/noderings-go) is the official Go client for the NodeRings API.
 
+## Links
+
+- Website: [noderings.com](https://noderings.com)
+- Docs: [docs.noderings.com](https://docs.noderings.com)
+- Guide: [noderings.com/blog/chef-vps](https://noderings.com/blog/chef-vps)
+
 ## License
 
 Copyright NodeRings. Licensed under the [Apache License, Version 2.0](LICENSE).
