@@ -26,9 +26,8 @@ jobs:
         with:
           ruby-version: ${{ matrix.ruby }}
           bundler-cache: true
-      - name: Unit tests
-        run: bundle exec rake spec
-      - name: Chefstyle
-        run: bundle exec rake style
+      # The same command as the local `make check`: Chefstyle, then the unit tests.
+      - name: Check
+        run: bundle exec rake check
       - name: Build the gem
         run: gem build *.gemspec

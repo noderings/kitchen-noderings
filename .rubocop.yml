@@ -7,3 +7,16 @@ AllCops:
   Exclude:
     - "pkg/**/*"
     - "vendor/**/*"
+
+# lib/kitchen/driver/noderings/client.rb and compute.rb are generated copies of
+# the NodeRings API client that lives in the noderings cookbook (libraries/). They are
+# linted here so a bad copy is caught, but offenses in them are fixed in the cookbook
+# source and copied again, never edited in this repository.
+
+# A `rubocop:disable` that no longer hides anything is an offense, and a block-level
+# disable must be closed with `rubocop:enable`.
+Lint/RedundantCopDisableDirective:
+  Enabled: true
+
+Lint/MissingCopEnableDirective:
+  Enabled: true

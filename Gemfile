@@ -10,7 +10,9 @@ group :test do
 end
 
 group :cookstyle do
-  gem "cookstyle"
+  # Exact pin: each Cookstyle release locks one RuboCop version (9.0.0 uses RuboCop
+  # 1.90.0, the pair Cinc/Chef Workstation 26 ships), and there is no Gemfile.lock.
+  gem "cookstyle", "9.0.0"
 end
 
 group :docs do
